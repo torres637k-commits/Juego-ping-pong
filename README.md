@@ -1,5 +1,4 @@
-# Juego-ping-pong
-Juego 2D basado en el clasico juego de atari ping pong
+
 # Juego de ping-pong
 
 Juego 2D basado en el clásico **Atari Pong**, diseñado primero de forma modular mediante diagramas de flujo en **RAPTOR** como base para su implementación en **Python**.
